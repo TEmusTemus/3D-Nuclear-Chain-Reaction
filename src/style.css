@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+html, body, #app { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { background: #020617; color: #e6f0ff; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+canvas { display: block; }
+#hud { position: fixed; z-index: 2; right: 24px; top: 24px; width: 230px; padding: 14px 17px; border: 1px solid rgba(125, 183, 255, 0.28); border-radius: 4px; background: rgba(2, 10, 28, 0.78); box-shadow: 0 0 28px rgba(42, 129, 255, 0.14); backdrop-filter: blur(7px); }
+#hud p { display: flex; justify-content: space-between; margin: 7px 0; font-size: 12px; letter-spacing: 0.1em; }
+#hud span { color: #89a5c9; }
+#hud strong { color: #fff; font-variant-numeric: tabular-nums; }
+#status { margin-top: 12px !important; padding-top: 10px; border-top: 1px solid rgba(125, 183, 255, 0.2); font-weight: 700; }
+.status-hot { color: #ff705f; }.status-cold { color: #68b7ff; }.status-stable { color: #68f0a0; }.status-neutral { color: #b1c1d9; }
+#meltdown:not([hidden]) { display: block; color: #ff4037; animation: alert 0.7s infinite alternate; }
+#k-chart { position: fixed; z-index: 2; right: 24px; top: 174px; border: 1px solid rgba(125, 183, 255, 0.28); border-radius: 4px; }
+.lil-gui.root { --background-color: rgba(5, 14, 34, 0.92); --widget-color: #1a3c67; --hover-color: #285890; --focus-color: #3673af; --text-color: #e5efff; margin: 24px; }
+@keyframes alert { from { opacity: 1; } to { opacity: 0.35; } }
+@media (max-width: 640px) {
+  #hud { top: auto; bottom: 12px; right: 12px; width: 220px; }
+  #k-chart { top: auto; bottom: 184px; right: 12px; width: 220px; height: 92px; }
+  .lil-gui.root { margin: 12px; max-width: calc(100vw - 24px); }
+}

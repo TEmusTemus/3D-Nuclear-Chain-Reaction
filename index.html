@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#020617" />
+    <title>Nuclear Chain Reaction</title>
+  </head>
+  <body>
+    <main id="app">
+      <section id="hud" aria-label="Simulation readout">
+        <p><span>NEUTRONS</span><strong id="neutron-count">0</strong></p>
+        <p><span>K-FACTOR</span><strong id="k-factor">—</strong></p>
+        <p><span>GENERATION</span><strong id="generation-count">0</strong></p>
+        <p id="status" class="status-neutral">INITIALIZING</p>
+        <p id="meltdown" hidden>MELTDOWN — SIMULATION CAPPED</p>
+      </section>
+      <canvas id="k-chart" width="240" height="100" aria-label="K-factor history"></canvas>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
