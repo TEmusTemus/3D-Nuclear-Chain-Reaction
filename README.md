@@ -1,6 +1,8 @@
-# 3D Nuclear Chain Reaction Simulator
+#3D Nuclear Chain Reaction Simulator
 
 An interactive Three.js visualization of a U-235 fission chain reaction. It is an educational model rather than a reactor-physics calculation: it uses simplified collision probability, prompt-neutron emission, and leakage rules to make criticality intuitive.
+
+<img width="1279" height="695" alt="image" src="https://github.com/user-attachments/assets/9caafed4-788b-4983-937b-355926bfc948" />
 
 ## Run locally
 
